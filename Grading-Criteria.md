@@ -41,7 +41,7 @@ Wir haben in PyCharm (Johannes)
 
 und in VSC (Massimo) gecoded:
 
-
+![WhatsApp Bild 2024-02-25 um 17 16 36_48024769](https://github.com/dhbwJK23/Escape-Room/assets/152898787/497bc3dc-ae67-45fb-a408-25b92a8a7bca)
 
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
